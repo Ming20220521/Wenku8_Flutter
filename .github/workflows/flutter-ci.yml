@@ -1,5 +1,5 @@
 name: Flutter source checks
-if: false
+
 on:
   push:
     branches: ['master']
@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   check:
+    if: false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
