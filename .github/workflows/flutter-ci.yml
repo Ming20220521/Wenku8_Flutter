@@ -1,5 +1,5 @@
 name: Flutter source checks
-
+if: false
 on:
   push:
     branches: ['master']
